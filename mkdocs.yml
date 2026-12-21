@@ -65,7 +65,7 @@ nav:
   - Home: index.md
   - ESP32 Components:
       - components/index.md
-      - dgx:
+      - DGX:
           - dgx/index.md
           - dgx/api-en.md
           - dgx/cookbook-en.md
@@ -123,17 +123,17 @@ nav:
               - dgx/18-bit-pixels-ru.md
               - dgx/first-piece-ru.md
               - dgx/nv3041a-ru.md
-      - dgx-di:
+      - DGX-DI:
           - dgx-di/index.md
           - dgx-di/tools/keyboard-editor/index.md
           - dgx-di/tools/pad-editor/index.md
-      - dgx-lvgl:
+      - DGX-LVGL:
           - dgx-lvgl/index.md
           - dgx-lvgl/how-it-works-en.md
           - dgx-lvgl/examples/index.md
           - По-русски:
               - dgx-lvgl/how-it-works-ru.md
-      - dgx-ui:
+      - DGX-UI:
           - dgx-ui/index.md
           - dgx-ui/en/getting-started.md
           - dgx-ui/en/api.md
@@ -149,7 +149,7 @@ nav:
               - dgx-ui/ru/api.md
               - dgx-ui/ru/cookbook.md
               - dgx-ui/ru/how-it-works.md
-      - dgx-ge:
+      - DGX-GE:
           - dgx-ge/index.md
           - dgx-ge/overview-en.md
           - dgx-ge/workflow-en.md
@@ -161,6 +161,17 @@ nav:
               - dgx-ge/workflow-ru.md
               - dgx-ge/animation-ru.md
               - dgx-ge/host-ru.md
+      - DGX Tcl Extra:
+          - dgx-tcl-extra/index.md
+          - dgx-tcl-extra/reference-en.md
+          - Examples:
+              - dgx-tcl-extra/examples/s3_tutorial/index.md
+              - dgx-tcl-extra/examples/s3_tutorial_screen/index.md
+          - По-русски:
+              - dgx-tcl-extra/ru/index.md
+              - dgx-tcl-extra/reference-ru.md
+              - dgx-tcl-extra/ru/s3_tutorial.md
+              - dgx-tcl-extra/ru/s3_tutorial_screen.md
       - boards:
           - boards/index.md
           - boards/en/getting-started.md
@@ -191,7 +202,11 @@ nav:
               - boards/ru/data-format.md
               - boards/ru/how-it-works.md
               - boards/ru/adding-a-board.md
-      - pn5180:
+      - board-setup:
+          - board-setup/index.md
+          - По-русски:
+              - board-setup/ru/index.md
+      - PN5180:
           - pn5180/index.md
           - pn5180/en/getting-started.md
           - pn5180/en/how-it-works.md
@@ -221,6 +236,14 @@ nav:
               - pn5180/ru/troubleshooting.md
               - pn5180/ru/api.md
               - pn5180/ru/development.md
+      - PN532:
+          - pn532/index.md
+      - HD44780:
+          - hd44780/index.md
+      - SCD4x:
+          - scd4x/index.md
+      - LD2410C:
+          - ld2410c/index.md
   - Projects:
       - projects/index.md
       - handwritten-clock:
@@ -247,6 +270,7 @@ nav:
       - articles/life-morphing-en/index.md
       - articles/living-water-en/index.md
       - articles/soft-pen-en/index.md
+      - articles/dgx-toolkit-en/index.md
       - dgx/dsi-display-en.md
       - По-русски:
           - articles/matrix-font-ru/index.md

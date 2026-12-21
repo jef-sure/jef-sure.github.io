@@ -20,10 +20,28 @@ projects:
       ru/index.md: README-ru.md
   dgx-ge:
     repo: esp32-component-dgx-ge
+  dgx-tcl-extra:
+    repo: esp32-component-dgx-tcl-extra
+    pages:
+      ru/index.md: README-ru.md
+      ru/s3_tutorial.md: examples/s3_tutorial/README-ru.md
+      ru/s3_tutorial_screen.md: examples/s3_tutorial_screen/README-ru.md
   boards:
     repo: esp32-component-boards
     pages:
       ru/index.md: README.ru.md
+  board-setup:
+    repo: esp32-component-board-setup
+    pages:
+      ru/index.md: README-ru.md
+  pn532:
+    repo: esp32-component-pn532
+  hd44780:
+    repo: esp32-component-hd44780
+  scd4x:
+    repo: esp32-component-scd4x
+  ld2410c:
+    repo: esp32-component-ld2410c
   handwritten-clock:
     repo: handwritten-clock
     pages:
