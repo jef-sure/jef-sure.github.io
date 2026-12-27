@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://jef-sure.github.io/sitemap.xml
+Sitemap: https://petrusevich.org/sitemap.xml

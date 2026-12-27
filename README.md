@@ -1,6 +1,6 @@
 # The site of my projects
 
-The source of https://jef-sure.github.io/. The documentation of each project
+The source of https://petrusevich.org/. The documentation of each project
 is not written here: it is taken from the project's repository at its latest
 release. What lives here, in `pages/`, is the rest:
 

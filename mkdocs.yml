@@ -1,7 +1,7 @@
 # The pages come from the repositories of the components: assemble.py puts
 # them into build/docs by the nav below and projects.yml, then mkdocs builds.
 site_name: Anton Petrusevich
-site_url: https://jef-sure.github.io/
+site_url: https://petrusevich.org/
 docs_dir: build/docs
 site_dir: build/site
 
