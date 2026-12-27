@@ -9,4 +9,5 @@
 | [Bringing Text to Life on an ESP32](living-water-en/index.md) | [Живая вода для ESP32: рукописный шрифт и морфинг](living-water-ru/index.md) | [Habr](https://habr.com/ru/articles/1093548/), [Hackaday.io](https://hackaday.io/project/206968-bringing-text-to-life-on-an-esp32) |
 | [Hard pen, soft pen](soft-pen-en/index.md) | [Перо и мягкое перо](soft-pen-ru/index.md) | [Habr](https://habr.com/ru/articles/1114730/), [Hackaday.io](https://hackaday.io/project/206968/log/253136-hard-pen-soft-pen) (seven logs) |
 | [DGX: an ESP32 graphics toolkit, I2C to MIPI-DSI](dgx-toolkit-en/index.md) | | [Hackaday.io](https://hackaday.io/project/207658-dgx-an-esp32-graphics-toolkit-i2c-to-mipi-dsi), nine logs so far |
+| | [Перекидные часы на ESP32](https://habr.com/ru/articles/1122220/) | [Habr](https://habr.com/ru/articles/1122220/) |
 | [A MIPI-DSI Display in DGX: Frame Buffer, Scan and Tearing](../dgx/dsi-display-en.md) | [Дисплей на MIPI-DSI в DGX: кадровый буфер, луч и разрывы](../dgx/dsi-display-ru.md) | the DGX documentation |

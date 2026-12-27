@@ -1,55 +1,148 @@
-# Anton Petrusevich
+---
+title: ESP32 components for displays, touch and sensors
+description: Components for ESP-IDF programs on ESP32 microcontrollers - the DGX display library, touch input, widgets, LVGL, a game engine, board descriptions, NFC readers and sensors.
+hide:
+  - navigation
+  - toc
+---
 
-Components and programs for ESP32 microcontrollers with displays, built on
-ESP-IDF. DGX drives SPI, QSPI, I2C, 8-bit parallel and MIPI-DSI panels, from
-0.96-inch OLEDs and e-paper to the 10.1-inch display of an ESP32-P4, and draws
-on them with anti-aliased fonts, alpha blending, crossfades, a translucent
-overlay layer, handwritten text written stroke by stroke, and dot morphing.
-dgx-ui puts light widgets on them, DGX-LVGL runs LVGL on the same displays,
-DGX-DI adds touch input, and boards describes a board once, as data.
+<div class="start" markdown>
+<div markdown>
 
-<div class="grid cards" markdown>
+# ESP32 components for displays, touch and sensors
 
--   **[Handwritten clock](handwritten-clock/index.md)**
+Libraries in C for ESP-IDF programs. All of them are in the ESP Component
+Registry, and a project takes one with a single command:
 
-    ![The handwritten clock on the 2.8-inch display of an ESP32 board](home/clock-cyd.jpg)
+```sh
+idf.py add-dependency "jef-sure/dgx"
+```
 
-    A weather clock on an ESP32: the time, the temperature and the place
-    name written by a pen in a font of Bézier curves.
+I'm [Anton Petrusevich](about/index.md). I write them mostly as a hobby, for
+the clocks and other devices I build.
+
+[Start with DGX](dgx/index.md){ .md-button .md-button--primary }
+[All components](components/index.md){ .md-button }
+
+</div>
+<div markdown>
+
+[![12:05, rain and sun, 12°C and "Neustadt an der Weinstraße", all in a handwritten font](home/clock.png)](handwritten-clock/index.md)
+
+The [handwritten clock](handwritten-clock/index.md), 320×240 pixels, drawn
+with DGX. The picture comes from the clock's own code, run on a PC.
+
+</div>
+</div>
+
+## Displays
+
+<div class="parts" markdown>
 
 -   **[DGX](dgx/index.md)**
 
-    ![A pen writing "The quick brown fox jumps over the lazy dog" in the handwritten font](home/handwriting.gif)
+    The display library: SPI, QSPI, I2C, parallel, RGB and MIPI-DSI panels,
+    fonts, pictures, charts, handwriting. Programs in C, scripts in Tcl.
 
-    The display library under all of it. Here it writes with a pen, stroke
-    by stroke, in a font of Bézier curves.
+-   **[DGX-UI](dgx-ui/index.md)**
 
--   **[Dot morphing](articles/matrix-font-en/index.md)**
+    Light widgets in rows and columns. Only what changed is written to the
+    display.
 
-    <video src="home/dot-morph.mp4" autoplay loop muted playsinline></video>
+-   **[DGX-DI](dgx-di/index.md)**
 
-    Digits and weather symbols that flow dot by dot from one into another.
+    Touch input: gestures, buttons, a game pad and a keyboard on the display.
 
--   **[Morphing in the Game of Life](articles/life-morphing-en/index.md)**
+-   **[DGX-LVGL](dgx-lvgl/index.md)**
 
-    <video src="home/life-morph.mp4" autoplay loop muted playsinline></video>
+    LVGL on the displays and touch panels that DGX and DGX-DI drive.
 
-    Cells that are born and die smoothly instead of switching on and off.
+-   **[DGX-GE](dgx-ge/index.md)**
 
--   **[CO2 station](articles/co2-station-en/index.md)**
+    A small engine for 2D and 2.5D games.
 
-    ![The CO2 station with its round display](home/co2-station.jpg)
+-   **[DGX Tcl Extra](dgx-tcl-extra/index.md)**
 
-    An ESP32-C3, an SCD41 sensor and a round GC9A01 display, reporting to
-    Home Assistant over MQTT.
+    Peripherals and the network for Tcl scripts: I2C, UART, sound, Wi-Fi,
+    HTTP, MQTT, BLE.
 
 </div>
 
-## What is here
+## Boards
 
-| Part | What is in it |
-| --- | --- |
-| [ESP32 Components](components/index.md) | Components for ESP-IDF programs: DGX for displays and graphics, touch input, widgets, LVGL on DGX displays, a game engine, boards described as data, an NFC reader |
-| [Projects](projects/index.md) | Programs built on the components: the handwritten clock |
-| [Articles](articles/index.md) | Articles on the components and projects, first published on Habr, Hackster and Hackaday.io |
-| [Misc](misc/index.md) | Everything else: FIT Visualizer, an extension of VS Code for workouts |
+<div class="parts" markdown>
+
+-   **[boards](boards/index.md)**
+
+    Write the program once and choose the board when you build it.
+
+-   **[board-setup](board-setup/index.md)**
+
+    Wi-Fi from a phone, the time from the network and a page of settings.
+
+</div>
+
+## Sensors, readers and character displays
+
+<div class="parts" markdown>
+
+-   **[PN5180](pn5180/index.md)**
+
+    NFC reader for ISO14443A and ISO15693 cards, all the cards in the field
+    in one poll.
+
+-   **[PN532](pn532/index.md)**
+
+    NFC reader over SPI, I2C or UART.
+
+-   **[SCD4x](scd4x/index.md)**
+
+    CO2, temperature and humidity: SCD40, SCD41 and SCD43.
+
+-   **[LD2410C](ld2410c/index.md)**
+
+    Human presence radar.
+
+-   **[HD44780](hd44780/index.md)**
+
+    Character LCDs, over I2C or on GPIO.
+
+</div>
+
+## Built with them
+
+<div class="grid cards" markdown>
+
+-   ![Two dark flip cards show 14:11 on a 2.8-inch display, the date below](home/flip-clock.jpg)
+
+    **[Flip clock](dgx/examples/flip_clock_demo/index.md)**
+
+    Two cards that flip over when the time changes. An example of DGX.
+
+-   ![The CO2 station with its round display](home/co2-station.jpg)
+
+    **[CO2 station](articles/co2-station-en/index.md)**
+
+    An ESP32-C3, an SCD41 sensor and a round display, reporting to Home
+    Assistant over MQTT.
+
+-   <video src="home/life-morph.mp4" autoplay loop muted playsinline></video>
+
+    **[Morphing in the Game of Life](articles/life-morphing-en/index.md)**
+
+    Cells that are born and die smoothly instead of switching on and off.
+
+</div>
+
+## Articles
+
+- [DGX: an ESP32 graphics toolkit](articles/dgx-toolkit-en/index.md): a
+  project log about the flash cache, stray pixels, tearing and JPEG, with the
+  numbers measured on the boards.
+- [Hard pen, soft pen](articles/soft-pen-en/index.md): how a smooth line is
+  drawn on square pixels. [По-русски](articles/soft-pen-ru/index.md)
+- [Bringing Text to Life on an ESP32](articles/living-water-en/index.md): how
+  the handwritten font was made.
+  [По-русски](articles/living-water-ru/index.md)
+
+[All articles](articles/index.md)

@@ -10,7 +10,8 @@
 .md-typeset .grid.cards video {
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
   border-radius: 0.2rem;
 }
 
@@ -18,4 +19,69 @@
 .md-typeset .formula {
   text-align: center;
   font-size: 1.2em;
+}
+
+/* the start page: the text and the picture side by side */
+.md-typeset .start {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: center;
+}
+
+.md-typeset .start h1 {
+  margin-bottom: 0.8rem;
+  color: inherit;
+  font-weight: 400;
+}
+
+.md-typeset .start .md-button {
+  margin: 0.2rem 0.4rem 0.2rem 0;
+}
+
+/* the theme's own color of an outlined button is hard to read on dark */
+.md-typeset .start .md-button:not(.md-button--primary, :hover, :focus) {
+  color: var(--md-typeset-a-color);
+}
+
+.md-typeset .start img {
+  display: block;
+  width: 100%;
+  padding: 0.7rem;
+  background: #000;
+  border-radius: 0.2rem;
+}
+
+/* the components of the start page: a name and a line about it */
+.md-typeset .parts > ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 2.4rem;
+  margin: 0;
+  list-style: none;
+}
+
+.md-typeset .parts > ul > li {
+  margin: 0;
+}
+
+.md-typeset .parts > ul > li > p {
+  margin: 0;
+}
+
+@media screen and (max-width: 59.9375em) {
+  .md-typeset .start {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .md-typeset .parts > ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 29.9375em) {
+  .md-typeset .parts > ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
