@@ -60,7 +60,8 @@ markdown_extensions:
 # with --strict each of these stops the build
 validation:
   omitted_files: warn
-  absolute_links: warn
+  # assemble.py writes the pictures of HTML tags from the root of the site
+  absolute_links: relative_to_docs
   unrecognized_links: warn
   anchors: warn
 

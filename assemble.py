@@ -228,6 +228,15 @@ class Site:
     def relative(target, source):
         return posixpath.relpath(target, posixpath.dirname(source))
 
+    @staticmethod
+    def from_root(url, page):
+        """The address of a picture in an HTML tag. MkDocs serves x.md as x/
+        and corrects the relative addresses of Markdown, but leaves HTML as it
+        is, so there the address starts at the root of the site."""
+        if not url or url.startswith(("#", "/")) or SCHEME.match(url):
+            return url
+        return "/" + posixpath.normpath(posixpath.join(posixpath.dirname(page.site), url))
+
     # -- pages ---------------------------------------------------------------
 
     def rewrite_inline(self, text, page):
@@ -240,11 +249,14 @@ class Site:
                     parts = []
                     for item in value.split(","):
                         bits = item.strip().split(None, 1)
-                        bits[0] = self.resolve(bits[0], page, True)
+                        bits[0] = self.from_root(self.resolve(bits[0], page, True), page)
                         parts.append(" ".join(bits))
                     value = ", ".join(parts)
                 else:
-                    value = self.resolve(value, page, m["attr"].startswith("src"))
+                    image = m["attr"].startswith("src")
+                    value = self.resolve(value, page, image)
+                    if image:
+                        value = self.from_root(value, page)
                 return f'{m["attr"]}{m["q"]}{value}{m["q"]}'
             url = m["url"]
             bracketed = url.startswith("<")
