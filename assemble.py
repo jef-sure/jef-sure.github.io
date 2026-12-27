@@ -180,6 +180,8 @@ class Site:
             if m["owner"].lower() != self.owner.lower() or project is None:
                 return url
             path = unquote(m["path"]).strip("/")
+            if VERSION.match(m["ref"]) and not os.path.exists(os.path.join(project.dir, path)):
+                return url  # an older release on purpose: the file has gone since
             rest = m["rest"] or ""
             if m.re is RAW or m["kind"] == "raw":
                 image = True
