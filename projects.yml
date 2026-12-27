@@ -6,47 +6,85 @@
 #   <section>/index.md        README.md
 #   <section>/<dir>/index.md  <dir>/README.md
 #   <section>/<path>.md       docs/<path>.md
+#
+# "name" and "about" go into the titles of the pages, see titles.py;
+# "name_ru" and "about_ru" are for the pages in Russian, where they differ.
 owner: jef-sure
 projects:
   dgx:
+    name: DGX
+    about: graphics for ESP32 displays, I2C to MIPI-DSI
     repo: esp32-component-dgx
   dgx-di:
+    name: DGX-DI
+    about: touch input for ESP32 displays
     repo: esp32-component-dgx-di
   dgx-lvgl:
+    name: DGX-LVGL
+    about: LVGL on DGX displays, ESP32
     repo: esp32-component-dgx-lvgl
   dgx-ui:
+    name: DGX-UI
+    about: widgets for ESP32 displays
+    about_ru: виджеты для дисплеев на ESP32
     repo: esp32-component-dgx-ui
     pages:
       ru/index.md: README-ru.md
   dgx-ge:
+    name: DGX-GE
+    about: a small 2D game engine for ESP32
     repo: esp32-component-dgx-ge
   dgx-tcl-extra:
+    name: DGX Tcl Extra
+    about: ESP32 peripherals and network in Tcl
+    about_ru: периферия и сеть ESP32 на Tcl
     repo: esp32-component-dgx-tcl-extra
     pages:
       ru/index.md: README-ru.md
       ru/s3_tutorial.md: examples/s3_tutorial/README-ru.md
       ru/s3_tutorial_screen.md: examples/s3_tutorial_screen/README-ru.md
   boards:
+    name: boards
+    about: ESP32 boards described as data for ESP-IDF
+    about_ru: описания плат ESP32 для ESP-IDF
     repo: esp32-component-boards
     pages:
       ru/index.md: README.ru.md
   board-setup:
+    name: board-setup
+    about: Wi-Fi setup of an ESP32 from a phone
+    about_ru: настройка Wi-Fi на ESP32 с телефона
     repo: esp32-component-board-setup
     pages:
       ru/index.md: README-ru.md
   pn532:
+    name: PN532
+    about: an NFC reader driver for ESP32
     repo: esp32-component-pn532
   hd44780:
+    name: HD44780
+    about: a character LCD driver for ESP32
     repo: esp32-component-hd44780
   scd4x:
+    name: SCD4x
+    about: a CO2 sensor driver for ESP32
     repo: esp32-component-scd4x
   ld2410c:
+    name: LD2410C
+    about: a presence radar driver for ESP32
     repo: esp32-component-ld2410c
   handwritten-clock:
+    name: Handwritten clock
+    name_ru: Рукописные часы
+    about: an ESP32 weather clock
+    about_ru: время и погода на ESP32
     repo: handwritten-clock
     pages:
       ru/index.md: README-rus.md
   pn5180:
+    name: PN5180
+    about: an NFC reader driver for ESP32
+    about_ru: драйвер считывателя NFC для ESP32
     repo: esp32-component-pn5180
     pages:
       ru/index.md: README.ru.md

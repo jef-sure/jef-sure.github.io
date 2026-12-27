@@ -20,6 +20,9 @@ release. What lives here, in `pages/`, is the rest:
   way MkDocs reads them, since GitHub nests by two spaces and MkDocs by four.
 - `dates.py`: puts the day each page last changed into `sitemap.xml`: the day
   of the release that changed it, or of the commit for a page of `pages/`.
+- `titles.py`: the title of a page in the browser and in a search: the heading
+  of the page and the component it belongs to, since several components have
+  an "API reference". The names come from `projects.yml`.
 - `compare.py`: counts headings, list items, code, table cells and pictures
   of each page against the same file rendered as GitHub reads Markdown. A
   difference means the site shows the file otherwise than GitHub does.
