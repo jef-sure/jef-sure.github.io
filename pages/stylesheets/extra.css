@@ -44,12 +44,30 @@
   color: var(--md-typeset-a-color);
 }
 
-.md-typeset .start img {
+.md-typeset .start img,
+.md-typeset .start video {
   display: block;
+  box-sizing: border-box;
   width: 100%;
+  height: auto;
   padding: 0.7rem;
   background: #000;
   border-radius: 0.2rem;
+}
+
+/* the video moves; who asks the system for less motion gets the picture */
+.md-typeset .start .still {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .start video {
+    display: none;
+  }
+
+  .md-typeset .start .still {
+    display: block;
+  }
 }
 
 /* the components of the start page: a name and a line about it */

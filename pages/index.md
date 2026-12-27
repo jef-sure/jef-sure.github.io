@@ -27,10 +27,12 @@ the clocks and other devices I build.
 </div>
 <div markdown>
 
-[![12:05, rain and sun, 12°C and "Neustadt an der Weinstraße", all in a handwritten font](home/clock.png)](handwritten-clock/index.md)
+<video src="home/clock.mp4" poster="home/clock.png" width="1280" height="960" autoplay loop muted playsinline aria-label="The clock writes the time, the weather and the name of a town with a pen; then the minute and the weather change"></video>
+
+[![12:05, rain and sun, 12°C and "Neustadt an der Weinstraße", all in a handwritten font](home/clock.png){ .still }](handwritten-clock/index.md)
 
 The [handwritten clock](handwritten-clock/index.md), 320×240 pixels, drawn
-with DGX. The picture comes from the clock's own code, run on a PC.
+with DGX. The video comes from the clock's own code, run on a PC.
 
 </div>
 </div>
