@@ -75,7 +75,14 @@ nav:
       - DGX:
           - dgx/index.md
           - dgx/api-en.md
-          - dgx/cookbook-en.md
+          - Cookbook:
+              - dgx/cookbook-en.md
+              - dgx/cookbook-text-en.md
+              - dgx/cookbook-figures-en.md
+              - dgx/cookbook-pictures-en.md
+              - dgx/cookbook-effects-en.md
+              - dgx/cookbook-handwriting-en.md
+              - dgx/cookbook-displays-en.md
           - dgx/panels-en.md
           - dgx/fonts-en.md
           - dgx/font2c/index.md
@@ -125,6 +132,14 @@ nav:
               - dgx/examples/arduino_demo/index.md
           - По-русски:
               - dgx/cookbook-ru.md
+              - dgx/cookbook-text-ru.md
+              - dgx/cookbook-figures-ru.md
+              - dgx/cookbook-pictures-ru.md
+              - dgx/cookbook-effects-ru.md
+              - dgx/cookbook-handwriting-ru.md
+              - dgx/cookbook-displays-ru.md
+              - dgx/arduino-ru.md
+              - dgx/host-window-ru.md
               - dgx/fonts-ru.md
               - dgx/handwriting-ru.md
               - dgx/hw-font-ru.md
