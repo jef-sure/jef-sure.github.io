@@ -18,3 +18,15 @@ component as of its latest release; the source is in its repository on GitHub.
 | [HD44780](../hd44780/index.md) | Character LCDs with an HD44780 controller, through a PCF8574 I2C backpack or on GPIO in 4-bit or 8-bit mode |
 | [SCD4x](../scd4x/index.md) | Sensirion SCD40, SCD41 and SCD43 CO2, temperature and humidity sensors over I2C |
 | [LD2410C](../ld2410c/index.md) | The HLK-LD2410C human presence radar over UART: every command of its protocol, targets and the readings of each distance gate |
+
+## Reported to Espressif
+
+Bugs in ESP-IDF that I ran into while working on the components and on my
+projects, with a workaround for each. The linked issue shows whether it has
+been fixed since.
+
+| What goes wrong | Seen on | Workaround |
+| --- | --- | --- |
+| Deep sleep with an EXT1 source ends at once when the wakeup level differs from that of the previous sleep: [issue 19795](https://github.com/espressif/esp-idf/issues/19795) | ESP32-S31, ESP-IDF 6.1 | Write the level first: `rtc_hal_ext1_set_wakeup_pins(0, high ? UINT32_MAX : 0)` right before `esp_deep_sleep_start()` |
+| A 2D DMA transfer that swaps the bytes of RGB565 pixels never completes: [issue 19226](https://github.com/espressif/esp-idf/issues/19226) | ESP32-P4, ESP-IDF 6.1; broken since 6.0.3 | Set `out_color_input_sel_chn` of the TX channel to 2 before the start, as the program in the issue shows. DGX does this itself in its MIPI-DSI bus |
+| `esp_http_client_perform()` with `is_async` keeps returning `ESP_ERR_HTTP_EAGAIN` forever after a network failure: [issue 7045](https://github.com/espressif/esp-idf/issues/7045) | ESP32, ESP-IDF 4.2; reproduced by others up to 5.1.6 | Put a timeout on the loop that calls it, as [this clock](https://github.com/jef-sure/dgx_clock/blob/main/main/http_client_request.c) does |
