@@ -1,3 +1,7 @@
+---
+description: "A CO2 station on an ESP32-C3 with an SCD41 sensor and a round display: hardware, soldering, power, firmware, MQTT and Home Assistant."
+---
+
 # ESP32-C3 CO2 Station with MQTT & Home Assistant Integration
 
 *First published on [Hackster](https://www.hackster.io/antonpetrusevichmobile/esp32-c3-co2-station-with-mqtt-home-assistant-integration-b83ea3).*

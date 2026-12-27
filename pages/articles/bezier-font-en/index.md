@@ -1,3 +1,7 @@
+---
+description: "Clock digits drawn as cubic Bézier curves on a microcontroller, each morphing smoothly into the next: the idea, the theory and the code."
+---
+
 # A Bézier Curve Font on a Microcontroller
 
 *Translated from the Russian original, first published on [Habr](https://habr.com/ru/articles/818873/).*

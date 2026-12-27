@@ -1,3 +1,7 @@
+---
+description: "How to draw thick, smooth lines on a small ESP32 display: splitting curves, joints, anti-aliased edges, even widths and erasing."
+---
+
 # Hard pen, soft pen
 
 The clock on the CYD (the Cheap Yellow Display, an ESP32 development board)

@@ -9,12 +9,23 @@
 #
 # "name" and "about" go into the titles of the pages, see titles.py;
 # "name_ru" and "about_ru" are for the pages in Russian, where they differ.
+# "descriptions" are for search engines, see descriptions.py.
 owner: jef-sure
 projects:
   dgx:
     name: DGX
     about: graphics for ESP32 displays, I2C to MIPI-DSI
     repo: esp32-component-dgx
+    descriptions:
+      index.md: "A graphics library for ESP32 displays on SPI, QSPI, I2C, parallel, RGB and MIPI-DSI: shapes, fonts, pictures, handwritten text, morphing and scripts in Tcl."
+      tcl-start-en.md: "Your first Tcl script on an ESP32: a ready-made project, Tcl on a PC, a console on the CYD, your own firmware and a command written in C."
+      tcl-start-ru.md: "Первый скрипт Tcl на ESP32: готовый проект, Tcl на компьютере, консоль на плате CYD, своя прошивка и своя команда на C."
+      tcl-basics-en.md: "Tcl for C programmers: short lessons with examples that run on a PC, and how the DGX dialect differs from tclsh."
+      tcl-basics-ru.md: "Tcl для программиста, который знает C: короткие уроки с примерами, которые запускаются на компьютере, и отличия Tcl в DGX от tclsh."
+      tcl-reference-en.md: "Reference for the Tcl dialect that DGX runs on the ESP32: commands, syntax rules, build-time errors and differences from Tcl 8.6."
+      tcl-reference-ru.md: "Команды и правила Tcl, который выполняет DGX на ESP32, ошибки, которые находит сборка прошивки, и отличия от Tcl 8.6."
+      tcl-c-api-en.md: "How to run Tcl scripts from a C program on the ESP32 with DGX: the interpreter, modules, running scripts and writing commands in C."
+      tcl-c-api-ru.md: "Как программа на C для ESP32 выполняет скрипты Tcl в DGX: интерпретатор, модули, запуск скриптов и команды, написанные на C."
   dgx-di:
     name: DGX-DI
     about: touch input for ESP32 displays
@@ -50,6 +61,9 @@ projects:
     repo: esp32-component-boards
     pages:
       ru/index.md: README.ru.md
+    descriptions:
+      en/api.md: "The functions and structures in boards.h. They are the same for every board and return false or NULL if the board lacks the part."
+      ru/api.md: "Функции и структуры boards.h: одни и те же на каждой плате, а для части, которой у платы нет, возвращается false или NULL."
   board-setup:
     name: board-setup
     about: Wi-Fi setup of an ESP32 from a phone

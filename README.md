@@ -23,6 +23,9 @@ release. What lives here, in `pages/`, is the rest:
 - `titles.py`: the title of a page in the browser and in a search: the heading
   of the page and the component it belongs to, since several components have
   an "API reference". The names come from `projects.yml`.
+- `descriptions.py`: the description of a page for search engines: its first
+  paragraph, or a text written by hand in `projects.yml` or in the front
+  matter of a page of `pages/`.
 - `compare.py`: counts headings, list items, code, table cells and pictures
   of each page against the same file rendered as GitHub reads Markdown. A
   difference means the site shows the file otherwise than GitHub does.

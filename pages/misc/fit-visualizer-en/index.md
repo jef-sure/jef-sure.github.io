@@ -1,3 +1,7 @@
+---
+description: "FIT Visualizer is a VS Code extension that opens FIT files, compares workouts and can have an LLM analyze them. How it came about and what it does."
+---
+
 # FIT Visualizer: From a Google AI Mistake to My Own Workout Analyzer
 
 *Translated from the Russian original, first published on [Habr](https://habr.com/ru/articles/1083882/).*

@@ -1,3 +1,7 @@
+---
+description: "Other projects by Anton Petrusevich: FIT Visualizer, a VS Code extension for analyzing workouts from FIT files."
+---
+
 # Misc
 
 | English | По-русски | First published on |

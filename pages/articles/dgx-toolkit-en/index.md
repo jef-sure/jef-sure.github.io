@@ -1,3 +1,7 @@
+---
+description: "Building DGX, an ESP32 graphics library: glyph morphing, the flash cache, translucency, stray pixels on QSPI, JPEG, and 60 frames a second."
+---
+
 # DGX: an ESP32 graphics toolkit, I2C to MIPI-DSI
 
 *First published on [Hackaday.io](https://hackaday.io/project/207658-dgx-an-esp32-graphics-toolkit-i2c-to-mipi-dsi) as a project of logs, which goes on; this page has the first nine.*

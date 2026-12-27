@@ -1,3 +1,7 @@
+---
+description: "A dot-matrix font for a microcontroller with characters that morph into one another dot by dot: how the font is designed and how the animation works."
+---
+
 # An Animated Dot-Matrix Font on a Microcontroller
 
 *Translated from the Russian original, first published on [Habr](https://habr.com/ru/articles/817927/).*

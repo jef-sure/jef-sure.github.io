@@ -1,3 +1,7 @@
+---
+description: "Articles by Anton Petrusevich about graphics and gadgets on the ESP32: fonts, handwritten text, morphing, a CO2 station and the DGX library, in English and Russian."
+---
+
 # Articles
 
 | English | По-русски | First published on |

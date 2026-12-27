@@ -35,6 +35,7 @@ extra_css:
 hooks:
   - dates.py
   - titles.py
+  - descriptions.py
 
 plugins:
   - search:

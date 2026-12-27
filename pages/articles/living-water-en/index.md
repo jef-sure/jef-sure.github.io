@@ -1,3 +1,7 @@
+---
+description: "A handwritten font for an ESP32: letters stored as pen strokes, joined by curves and written at the speed of a hand, and digits that morph into one another."
+---
+
 # Bringing Text to Life on an ESP32
 
 *First published on [Hackaday.io](https://hackaday.io/project/206968-bringing-text-to-life-on-an-esp32) as a project of 18 logs.*

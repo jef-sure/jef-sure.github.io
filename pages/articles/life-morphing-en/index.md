@@ -1,3 +1,7 @@
+---
+description: "Conway's Game of Life on a microcontroller, where each generation morphs into the next: the idea and the optimizations that made it fast enough."
+---
+
 # Morphing Cell Patterns in the Game of Life on a Microcontroller
 
 *Translated from the Russian original, first published on [Habr](https://habr.com/ru/articles/1081830/).*
