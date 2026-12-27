@@ -32,7 +32,7 @@ projects:
     repo: esp32-component-dgx-di
   dgx-lvgl:
     name: DGX-LVGL
-    about: LVGL on DGX displays, ESP32
+    about: LVGL on ESP32 displays through DGX
     repo: esp32-component-dgx-lvgl
   dgx-ui:
     name: DGX-UI
@@ -43,7 +43,7 @@ projects:
       ru/index.md: README-ru.md
   dgx-ge:
     name: DGX-GE
-    about: a small 2D game engine for ESP32
+    about: a small 2D game engine for the ESP32
     repo: esp32-component-dgx-ge
   dgx-tcl-extra:
     name: DGX Tcl Extra
@@ -56,7 +56,7 @@ projects:
       ru/s3_tutorial_screen.md: examples/s3_tutorial_screen/README-ru.md
   boards:
     name: boards
-    about: ESP32 boards described as data for ESP-IDF
+    about: ESP32 board support for ESP-IDF
     about_ru: описания плат ESP32 для ESP-IDF
     repo: esp32-component-boards
     pages:
@@ -66,26 +66,26 @@ projects:
       ru/api.md: "Функции и структуры boards.h: одни и те же на каждой плате, а для части, которой у платы нет, возвращается false или NULL."
   board-setup:
     name: board-setup
-    about: Wi-Fi setup of an ESP32 from a phone
+    about: ESP32 Wi-Fi setup from a phone
     about_ru: настройка Wi-Fi на ESP32 с телефона
     repo: esp32-component-board-setup
     pages:
       ru/index.md: README-ru.md
   pn532:
     name: PN532
-    about: an NFC reader driver for ESP32
+    about: an NFC reader driver for the ESP32
     repo: esp32-component-pn532
   hd44780:
     name: HD44780
-    about: a character LCD driver for ESP32
+    about: a character LCD driver for the ESP32
     repo: esp32-component-hd44780
   scd4x:
     name: SCD4x
-    about: a CO2 sensor driver for ESP32
+    about: a CO2 sensor driver for the ESP32
     repo: esp32-component-scd4x
   ld2410c:
     name: LD2410C
-    about: a presence radar driver for ESP32
+    about: a presence radar driver for the ESP32
     repo: esp32-component-ld2410c
   handwritten-clock:
     name: Handwritten clock
@@ -97,7 +97,7 @@ projects:
       ru/index.md: README-rus.md
   pn5180:
     name: PN5180
-    about: an NFC reader driver for ESP32
+    about: an NFC reader driver for the ESP32
     about_ru: драйвер считывателя NFC для ESP32
     repo: esp32-component-pn5180
     pages:

@@ -1,6 +1,6 @@
 ---
 title: ESP32 components for displays, touch and sensors
-description: Components for ESP-IDF programs on ESP32 microcontrollers - the DGX display library, touch input, widgets, LVGL, a game engine, board descriptions, NFC readers and sensors.
+description: "ESP-IDF components for the ESP32: the DGX display library, touch input, widgets, LVGL, a game engine, board support, NFC readers and sensors."
 hide:
   - navigation
   - toc
@@ -11,15 +11,15 @@ hide:
 
 # ESP32 components for displays, touch and sensors
 
-Libraries in C for ESP-IDF programs. All of them are in the ESP Component
-Registry, and a project takes one with a single command:
+C libraries for ESP-IDF. They are all in the ESP Component Registry, so you
+can add one to your project with a single command:
 
 ```sh
 idf.py add-dependency "jef-sure/dgx"
 ```
 
-I'm [Anton Petrusevich](about/index.md). I write them mostly as a hobby, for
-the clocks and other devices I build.
+I'm [Anton Petrusevich](about/index.md). I write them mostly as a hobby,
+for the clocks and other devices I build.
 
 [Start with DGX](dgx/index.md){ .md-button .md-button--primary }
 [All components](components/index.md){ .md-button }
@@ -27,13 +27,13 @@ the clocks and other devices I build.
 </div>
 <div markdown>
 
-<video src="home/clock.mp4" poster="home/clock.png" width="1280" height="960" autoplay loop muted playsinline aria-label="The clock writes the time, the weather and the name of a town with a pen; then the minute and the weather change"></video>
+<video src="home/clock.mp4" poster="home/clock.png" width="1280" height="960" autoplay loop muted playsinline aria-label="The clock writes the time, the weather and the name of a town stroke by stroke; then the minute and the weather change"></video>
 
 [![12:05, rain and sun, 12°C and "Neustadt an der Weinstraße", all in a handwritten font](home/clock.png){ .still }](handwritten-clock/index.md)
 
-The [handwritten clock](handwritten-clock/index.md) as the CYD shows it, an
-ESP32 board with a 2.8-inch 320×240 display. Drawn with DGX; the video comes
-from the clock's own code, run on a PC.
+The [handwritten clock](handwritten-clock/index.md) as it looks
+on a CYD, an ESP32 board with a 2.8-inch 320×240 display. The video was
+rendered with DGX by the clock's own code, running on a PC.
 
 </div>
 </div>
@@ -43,17 +43,18 @@ from the clock's own code, run on a PC.
 <div class="topic" markdown>
 <div markdown>
 
-DGX has an interpreter for a dialect of Tcl 8.6. Scripts are compiled to
-bytecode when the firmware is built, so a misspelt command stops the build,
+DGX includes an interpreter for a dialect of Tcl 8.6. Scripts are compiled to
+bytecode when the firmware is built, so a misspelled command stops the build,
 and the bytecode runs from flash.
 
-Thirteen small programs in Tcl take 72% of the time of Lua 5.5.1 on an ESP32
-and 34% of its RAM. Lua takes less flash: 141 KB against about 285 KB. On a
+In a benchmark of thirteen small programs on an ESP32, Tcl takes 72% of the
+time of Lua 5.5.1 and 34% of its RAM. Lua uses less flash: 141 KB compared
+with about 285 KB. On a
 chip with 4 MB of flash and some 300 KB of free RAM, a kilobyte of flash
 usually matters less than a kilobyte of RAM.
 
-Tcl is ahead most where one command computes an expression over all the
-numbers of an array. Lua is ahead in a heap sort and in a search through a
+Tcl gains the most where a single command evaluates an expression over a whole
+array of numbers. Lua is faster at heapsort and at finding a way through a
 maze.
 
 [Get started with Tcl](dgx/tcl-start-en.md){ .md-button .md-button--primary }
@@ -61,11 +62,11 @@ maze.
 
 </div>
 <div class="bars">
-<p>Average time of the thirteen programs on an ESP32, Tcl = 1</p>
+<p>Average run time of the thirteen programs on an ESP32, Tcl = 1</p>
 <div class="bar own"><span>Tcl</span><span style="--n: 1"></span><span>1</span></div>
 <div class="bar"><span>Lua 5.5.1</span><span style="--n: 1.39"></span><span>1.4</span></div>
 <div class="bar"><span>MicroPython 1.29.0</span><span style="--n: 3.73"></span><span>3.7</span></div>
-<p>Less is better. The geometric mean of thirteen ratios.</p>
+<p>Less is better. Geometric mean of the thirteen ratios.</p>
 </div>
 </div>
 
@@ -76,20 +77,20 @@ maze.
 -   **[DGX](dgx/index.md)**
 
     The display library: SPI, QSPI, I2C, parallel, RGB and MIPI-DSI panels,
-    fonts, pictures, charts, handwriting. Programs in C, scripts in Tcl.
+    fonts, images, charts, handwriting. Program it in C or Tcl.
 
 -   **[DGX-UI](dgx-ui/index.md)**
 
-    Light widgets in rows and columns. Only what changed is written to the
-    display.
+    Lightweight widgets laid out in rows and columns. Only what has changed
+    is sent to the display.
 
 -   **[DGX-DI](dgx-di/index.md)**
 
-    Touch input: gestures, buttons, a game pad and a keyboard on the display.
+    Touch input: gestures, buttons, an on-screen game pad and keyboard.
 
 -   **[DGX-LVGL](dgx-lvgl/index.md)**
 
-    LVGL on the displays and touch panels that DGX and DGX-DI drive.
+    LVGL on any display and touch panel supported by DGX and DGX-DI.
 
 -   **[DGX-GE](dgx-ge/index.md)**
 
@@ -97,7 +98,7 @@ maze.
 
 -   **[DGX Tcl Extra](dgx-tcl-extra/index.md)**
 
-    Peripherals and the network for Tcl scripts: I2C, UART, sound, Wi-Fi,
+    Peripherals and networking for Tcl scripts: I2C, UART, sound, Wi-Fi,
     HTTP, MQTT, BLE.
 
 </div>
@@ -108,11 +109,11 @@ maze.
 
 -   **[boards](boards/index.md)**
 
-    Write the program once and choose the board when you build it.
+    Write a program once and choose the board when you build it.
 
 -   **[board-setup](board-setup/index.md)**
 
-    Wi-Fi from a phone, the time from the network and a page of settings.
+    Wi-Fi setup from a phone, network time and a settings page.
 
 </div>
 
@@ -122,8 +123,8 @@ maze.
 
 -   **[PN5180](pn5180/index.md)**
 
-    NFC reader for ISO14443A and ISO15693 cards, all the cards in the field
-    in one poll.
+    NFC reader for ISO14443A and ISO15693 cards. Finds all the cards in the
+    field in one poll.
 
 -   **[PN532](pn532/index.md)**
 
@@ -139,7 +140,7 @@ maze.
 
 -   **[HD44780](hd44780/index.md)**
 
-    Character LCDs, over I2C or on GPIO.
+    Character LCDs over I2C or GPIO.
 
 </div>
 
@@ -151,7 +152,7 @@ maze.
 
     **[Flip clock](dgx/examples/flip_clock_demo/index.md)**
 
-    Two cards that flip over when the time changes. An example of DGX.
+    Two cards that flip when the time changes. One of the DGX examples.
 
 -   ![The CO2 station with its round display](home/co2-station.jpg)
 
@@ -164,17 +165,17 @@ maze.
 
     **[Morphing in the Game of Life](articles/life-morphing-en/index.md)**
 
-    Cells that are born and die smoothly instead of switching on and off.
+    Cells appear and fade away smoothly instead of switching on and off.
 
 </div>
 
 ## Articles
 
 - [DGX: an ESP32 graphics toolkit](articles/dgx-toolkit-en/index.md): a
-  project log about the flash cache, stray pixels, tearing and JPEG, with the
-  numbers measured on the boards.
-- [Hard pen, soft pen](articles/soft-pen-en/index.md): how a smooth line is
-  drawn on square pixels. [По-русски](articles/soft-pen-ru/index.md)
+  project log about the flash cache, stray pixels, tearing and JPEG decoding,
+  with measurements from real boards.
+- [Hard pen, soft pen](articles/soft-pen-en/index.md): how to
+  draw a smooth line with square pixels. [По-русски](articles/soft-pen-ru/index.md)
 - [Bringing Text to Life on an ESP32](articles/living-water-en/index.md): how
   the handwritten font was made.
   [По-русски](articles/living-water-ru/index.md)
