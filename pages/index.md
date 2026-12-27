@@ -31,8 +31,9 @@ the clocks and other devices I build.
 
 [![12:05, rain and sun, 12°C and "Neustadt an der Weinstraße", all in a handwritten font](home/clock.png){ .still }](handwritten-clock/index.md)
 
-The [handwritten clock](handwritten-clock/index.md), 320×240 pixels, drawn
-with DGX. The video comes from the clock's own code, run on a PC.
+The [handwritten clock](handwritten-clock/index.md) as the CYD shows it, an
+ESP32 board with a 2.8-inch 320×240 display. Drawn with DGX; the video comes
+from the clock's own code, run on a PC.
 
 </div>
 </div>
