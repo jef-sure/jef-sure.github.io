@@ -1,6 +1,6 @@
 # About
 
-I'm Anton Petrusevich. I've been programming since 1987, when I was in
+My name is Anton Petrusevich. I've been programming since 1987, when I was in
 seventh grade, and professionally since 1996. Mostly as a hobby, and sometimes
 at work, I write software for ESP32 devices with displays, in C with ESP-IDF.
 

@@ -18,8 +18,8 @@ can add one to your project with a single command:
 idf.py add-dependency "jef-sure/dgx"
 ```
 
-I'm [Anton Petrusevich](about/index.md). I write them mostly as a hobby,
-for the clocks and other devices I build.
+My name is [Anton Petrusevich](about/index.md). I write these libraries mostly
+as a hobby, for the clocks and other devices I build.
 
 [Start with DGX](dgx/index.md){ .md-button .md-button--primary }
 [All components](components/index.md){ .md-button }
