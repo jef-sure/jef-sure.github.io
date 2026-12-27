@@ -8,6 +8,11 @@ site leads to that page, a link to any other file of the repository leads to
 the file on GitHub at the same tag, and the pictures the pages show are
 copied next to them. Nothing else of a repository reaches the site.
 
+The date each page last changed goes to build/dates.json, and dates.py puts
+it into sitemap.xml: a page of a repository changes on the site with the
+release that brings another text of it, a page of the site itself with a
+commit.
+
     assemble.py                       the repositories from GitHub
     assemble.py --from ~/git          local clones, at their latest tags
     assemble.py --from ~/git --worktree
@@ -16,6 +21,7 @@ copied next to them. Nothing else of a repository reaches the site.
 """
 
 import argparse
+import json
 import os
 import posixpath
 import re
@@ -31,6 +37,7 @@ BUILD = os.path.join(HERE, "build")
 DOCS = os.path.join(BUILD, "docs")
 SRC = os.path.join(BUILD, "src")
 PAGES = os.path.join(HERE, "pages")  # the pages of the site itself
+DATES = os.path.join(BUILD, "dates.json")  # path on the site -> the day it changed
 
 
 class Loader(yaml.SafeLoader):
@@ -59,6 +66,40 @@ def latest_tag(url):
     if not tags:
         sys.exit(f"{url}: no tag of a release (like 1.2.3 or v1.2.3)")
     return max(tags)[1]
+
+
+def release_dates(project):
+    """The day of the release that brought each file of the latest one, as it is."""
+    # the trees of all the releases, without their files
+    git("fetch", "--quiet", "--depth", "1", "--filter=blob:none", "origin",
+        "refs/tags/*:refs/tags/*", cwd=project.dir)
+    releases = []
+    for line in git("for-each-ref", "--format=%(refname:strip=2) %(creatordate:short)",
+                    "refs/tags", cwd=project.dir).splitlines():
+        name, _, day = line.partition(" ")
+        m = VERSION.match(name)
+        if m:
+            releases.append((tuple(map(int, m.groups())), name, day))
+    dates = {}
+    same = None  # path -> blob, the files no later release has changed
+    for _, name, day in sorted(releases, reverse=True):
+        files = {}
+        for entry in git("ls-tree", "-r", "-z", name, cwd=project.dir).split("\0"):
+            if entry:
+                info, path = entry.split("\t", 1)
+                files[path] = info.split()[2]
+        if same is None:
+            same = files
+        same = {path: blob for path, blob in same.items() if files.get(path) == blob}
+        dates.update(dict.fromkeys(same, day))
+    return dates
+
+
+def commit_date(path):
+    """The day of the last commit of a file of this repository; None if unknown."""
+    if git("status", "--porcelain", "--", path, cwd=HERE):
+        return None
+    return git("log", "-1", "--format=%cs", "--", path, cwd=HERE).strip() or None
 
 
 def nav_pages(items):
@@ -97,6 +138,7 @@ class Project:
         self.dir = None
         self.ref = None
         self.pages = {}  # path in the repository -> path on the site
+        self.dates = {}  # path in the repository -> the day of its release
 
 
 GH = re.compile(r"^https?://github\.com/(?P<owner>[^/]+)/(?P<repo>[^/]+)/(?P<kind>blob|tree|raw)/"
@@ -421,6 +463,7 @@ def main():
         project.dir = os.path.join(SRC, project.section)
         shutil.rmtree(project.dir, ignore_errors=True)
         git("clone", "--quiet", "--depth", "1", "--branch", project.ref, url, project.dir)
+        project.dates = release_dates(project)
         print(f"{project.section}: {project.repo} at {project.ref}")
 
     # the pictures and styles of the site's own pages go as they are; its
@@ -434,7 +477,13 @@ def main():
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             shutil.copyfile(src, dest)
 
+    # without the history every page would seem to come from the last commit
+    history = git("rev-parse", "--is-shallow-repository", cwd=HERE).strip() == "false"
+    if not history:
+        site.problems.append("this clone has no history: the site's own pages get no dates")
+
     pages = []
+    dates = {}
     for site_path in nav_pages(mkdocs["nav"]):
         section, _, rel = site_path.partition("/")
         if section not in projects:
@@ -446,6 +495,7 @@ def main():
             shutil.copyfile(src, dest)
             with open(src, encoding="utf-8") as f:
                 check_fences(f.read(), site_path, site.problems)
+            dates[site_path] = commit_date(src) if history else None
             continue
         project = projects[section]
         repo_path = repo_path_of(rel, project.overrides)
@@ -453,6 +503,9 @@ def main():
             sys.exit(f"{site_path}: {project.repo} has no {repo_path} at {project.ref}")
         project.pages[repo_path] = site_path
         pages.append(Page(project, repo_path, site_path))
+        dates[site_path] = project.dates.get(repo_path)
+    with open(DATES, "w", encoding="utf-8") as f:
+        json.dump(dates, f, indent=1)
 
     for page in pages:
         with open(os.path.join(page.project.dir, page.repo_path), encoding="utf-8") as f:

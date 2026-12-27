@@ -24,6 +24,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # the dates of the pages come from the history
+          filter: blob:none
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
