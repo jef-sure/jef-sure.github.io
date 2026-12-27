@@ -85,6 +85,12 @@ nav:
           - dgx/first-piece-en.md
           - dgx/nv3041a-en.md
           - dgx/development-en.md
+          - Tcl:
+              - dgx/tcl-en.md
+              - dgx/tcl-start-en.md
+              - dgx/tcl-basics-en.md
+              - dgx/tcl-reference-en.md
+              - dgx/tcl-c-api-en.md
           - Examples:
               - dgx/examples/screen_demo/index.md
               - dgx/examples/graphicstest/index.md
@@ -123,6 +129,11 @@ nav:
               - dgx/18-bit-pixels-ru.md
               - dgx/first-piece-ru.md
               - dgx/nv3041a-ru.md
+              - dgx/tcl-ru.md
+              - dgx/tcl-start-ru.md
+              - dgx/tcl-basics-ru.md
+              - dgx/tcl-reference-ru.md
+              - dgx/tcl-c-api-ru.md
       - DGX-DI:
           - dgx-di/index.md
           - dgx-di/tools/keyboard-editor/index.md

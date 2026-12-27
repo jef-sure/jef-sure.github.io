@@ -38,6 +38,37 @@ from the clock's own code, run on a PC.
 </div>
 </div>
 
+## Scripts in Tcl
+
+<div class="topic" markdown>
+<div markdown>
+
+DGX has an interpreter for a dialect of Tcl 8.6. Scripts are compiled to
+bytecode when the firmware is built, so a misspelt command stops the build,
+and the bytecode runs from flash.
+
+Thirteen small programs in Tcl take 72% of the time of Lua 5.5.1 on an ESP32
+and 34% of its RAM. Lua takes less flash: 141 KB against about 285 KB. On a
+chip with 4 MB of flash and some 300 KB of free RAM, a kilobyte of flash
+usually matters less than a kilobyte of RAM.
+
+Tcl is ahead most where one command computes an expression over all the
+numbers of an array. Lua is ahead in a heap sort and in a search through a
+maze.
+
+[Get started with Tcl](dgx/tcl-start-en.md){ .md-button .md-button--primary }
+[How it was measured](dgx/benchmarks-en.md#tcl-beside-lua){ .md-button }
+
+</div>
+<div class="bars">
+<p>Average time of the thirteen programs on an ESP32, Tcl = 1</p>
+<div class="bar own"><span>Tcl</span><span style="--n: 1"></span><span>1</span></div>
+<div class="bar"><span>Lua 5.5.1</span><span style="--n: 1.39"></span><span>1.4</span></div>
+<div class="bar"><span>MicroPython 1.29.0</span><span style="--n: 3.73"></span><span>3.7</span></div>
+<p>Less is better. The geometric mean of thirteen ratios.</p>
+</div>
+</div>
+
 ## Displays
 
 <div class="parts" markdown>

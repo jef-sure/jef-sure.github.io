@@ -35,12 +35,14 @@
   font-weight: 400;
 }
 
-.md-typeset .start .md-button {
+.md-typeset .start .md-button,
+.md-typeset .topic .md-button {
   margin: 0.2rem 0.4rem 0.2rem 0;
 }
 
 /* the theme's own color of an outlined button is hard to read on dark */
-.md-typeset .start .md-button:not(.md-button--primary, :hover, :focus) {
+.md-typeset .start .md-button:not(.md-button--primary, :hover, :focus),
+.md-typeset .topic .md-button:not(.md-button--primary, :hover, :focus) {
   color: var(--md-typeset-a-color);
 }
 
@@ -70,6 +72,44 @@
   }
 }
 
+/* the topic of the start page: a text and a bar chart, --n is the value */
+.md-typeset .topic {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: center;
+}
+
+.md-typeset .bars p {
+  margin: 0 0 0.6rem;
+}
+
+.md-typeset .bars p:last-child {
+  margin: 0.6rem 0 0;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.7rem;
+}
+
+.md-typeset .bar {
+  display: grid;
+  grid-template-columns: 6.6rem minmax(0, 1fr) 1.6rem;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.4rem 0;
+  font-size: 0.7rem;
+}
+
+.md-typeset .bar > span:nth-child(2) {
+  width: calc(var(--n) / 3.73 * 100%);
+  height: 0.9rem;
+  background: var(--md-default-fg-color--light);
+  border-radius: 0 0.2rem 0.2rem 0;
+}
+
+.md-typeset .bar.own > span:nth-child(2) {
+  background: var(--md-typeset-a-color);
+}
+
 /* the components of the start page: a name and a line about it */
 .md-typeset .parts > ul {
   display: grid;
@@ -88,7 +128,8 @@
 }
 
 @media screen and (max-width: 59.9375em) {
-  .md-typeset .start {
+  .md-typeset .start,
+  .md-typeset .topic {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
   }
