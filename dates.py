@@ -19,4 +19,5 @@ def on_config(config):
 
 
 def on_page_markdown(markdown, page, config, files):
-    page.update_date = DATES.get(page.file.src_uri)
+    # MkDocs looks for the latest of the dates, so none is an empty string
+    page.update_date = DATES.get(page.file.src_uri) or ""
