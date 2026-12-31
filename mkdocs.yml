@@ -74,6 +74,7 @@ nav:
       - components/index.md
       - DGX:
           - dgx/index.md
+          - dgx/first-steps-en.md
           - dgx/api-en.md
           - Cookbook:
               - dgx/cookbook-en.md
@@ -87,7 +88,10 @@ nav:
           - dgx/fonts-en.md
           - dgx/font2c/index.md
           - dgx/font-editor/index.md
+          - dgx/pictures-en.md
+          - dgx/romfs-en.md
           - dgx/handwriting-en.md
+          - dgx/hw-font-en.md
           - dgx/pen-en.md
           - dgx/morphing-en.md
           - dgx/dsi-usage-en.md
@@ -108,6 +112,11 @@ nav:
               - dgx/tcl-vectors-en.md
               - dgx/tcl-c-api-en.md
           - Examples:
+              - dgx/examples/first_steps_1_hello/index.md
+              - dgx/examples/first_steps_2_text/index.md
+              - dgx/examples/first_steps_3_shapes/index.md
+              - dgx/examples/first_steps_4_motion/index.md
+              - dgx/examples/first_steps_5_pictures/index.md
               - dgx/examples/screen_demo/index.md
               - dgx/examples/graphicstest/index.md
               - dgx/examples/fonts_demo/index.md
@@ -132,8 +141,20 @@ nav:
               - dgx/examples/st7796s_demo/index.md
               - dgx/examples/nv3007_demo/index.md
               - dgx/examples/soft_shapes_demo/index.md
+              - dgx/examples/chart_demo/index.md
+              - dgx/examples/jpeg_demo/index.md
+              - dgx/examples/gif_demo/index.md
+              - dgx/examples/romfs_demo/index.md
               - dgx/examples/arduino_demo/index.md
+              - dgx/examples/tcl_hello/index.md
+              - dgx/examples/tcl_draw/index.md
+              - dgx/examples/tcl_chart/index.md
+              - dgx/examples/tcl_console/index.md
+              - dgx/examples/tcl_panel/index.md
+              - dgx/examples/tcl_host/index.md
           - По-русски:
+              - dgx/first-steps-ru.md
+              - dgx/api-ru.md
               - dgx/cookbook-ru.md
               - dgx/cookbook-text-ru.md
               - dgx/cookbook-figures-ru.md
@@ -141,9 +162,12 @@ nav:
               - dgx/cookbook-effects-ru.md
               - dgx/cookbook-handwriting-ru.md
               - dgx/cookbook-displays-ru.md
+              - dgx/panels-ru.md
               - dgx/arduino-ru.md
               - dgx/host-window-ru.md
               - dgx/fonts-ru.md
+              - dgx/pictures-ru.md
+              - dgx/romfs-ru.md
               - dgx/handwriting-ru.md
               - dgx/hw-font-ru.md
               - dgx/pen-ru.md
