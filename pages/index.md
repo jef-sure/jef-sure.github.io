@@ -47,11 +47,10 @@ DGX includes an interpreter for a dialect of Tcl 8.6. Scripts are compiled to
 bytecode when the firmware is built, so a misspelled command stops the build,
 and the bytecode runs from flash.
 
-In a benchmark of thirteen small programs on an ESP32, Tcl takes 72% of the
+In a benchmark of fourteen small programs on an ESP32, Tcl takes 64% of the
 time of Lua 5.5.1 and 34% of its RAM. Lua uses less flash: 141 KB compared
-with about 285 KB. On a
-chip with 4 MB of flash and some 300 KB of free RAM, a kilobyte of flash
-usually matters less than a kilobyte of RAM.
+with about 300 KB. On a chip with 4 MB of flash and some 300 KB of free RAM, a
+kilobyte of flash usually matters less than a kilobyte of RAM.
 
 Tcl gains the most where a single command evaluates an expression over a whole
 array of numbers. Lua is faster at heapsort and at finding a way through a
@@ -62,11 +61,11 @@ maze.
 
 </div>
 <div class="bars">
-<p>Average run time of the thirteen programs on an ESP32, Tcl = 1</p>
+<p>Average run time of the fourteen programs on an ESP32, Tcl = 1</p>
 <div class="bar own"><span>Tcl</span><span style="--n: 1"></span><span>1</span></div>
-<div class="bar"><span>Lua 5.5.1</span><span style="--n: 1.39"></span><span>1.4</span></div>
-<div class="bar"><span>MicroPython 1.29.0</span><span style="--n: 3.73"></span><span>3.7</span></div>
-<p>Less is better. Geometric mean of the thirteen ratios.</p>
+<div class="bar"><span>Lua 5.5.1</span><span style="--n: 1.56"></span><span>1.6</span></div>
+<div class="bar"><span>MicroPython 1.29.0</span><span style="--n: 4.3"></span><span>4.3</span></div>
+<p>Less is better. Geometric mean of the fourteen ratios.</p>
 </div>
 </div>
 

@@ -98,12 +98,14 @@ nav:
           - dgx/18-bit-pixels-en.md
           - dgx/first-piece-en.md
           - dgx/nv3041a-en.md
+          - dgx/co5300-en.md
           - dgx/development-en.md
           - Tcl:
               - dgx/tcl-en.md
               - dgx/tcl-start-en.md
               - dgx/tcl-basics-en.md
               - dgx/tcl-reference-en.md
+              - dgx/tcl-vectors-en.md
               - dgx/tcl-c-api-en.md
           - Examples:
               - dgx/examples/screen_demo/index.md
@@ -126,6 +128,7 @@ nav:
               - dgx/examples/dsi_demo/index.md
               - dgx/examples/ssd1322_demo/index.md
               - dgx/examples/ssd1680_demo/index.md
+              - dgx/examples/it8951_demo/index.md
               - dgx/examples/st7796s_demo/index.md
               - dgx/examples/nv3007_demo/index.md
               - dgx/examples/soft_shapes_demo/index.md
@@ -151,10 +154,12 @@ nav:
               - dgx/18-bit-pixels-ru.md
               - dgx/first-piece-ru.md
               - dgx/nv3041a-ru.md
+              - dgx/co5300-ru.md
               - dgx/tcl-ru.md
               - dgx/tcl-start-ru.md
               - dgx/tcl-basics-ru.md
               - dgx/tcl-reference-ru.md
+              - dgx/tcl-vectors-ru.md
               - dgx/tcl-c-api-ru.md
       - DGX-DI:
           - dgx-di/index.md
