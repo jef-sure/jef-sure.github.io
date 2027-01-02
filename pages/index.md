@@ -56,6 +56,10 @@ Tcl gains the most where a single command evaluates an expression over a whole
 array of numbers. Lua is faster at heapsort and at finding a way through a
 maze.
 
+The article [I Dug It Up, and Now It's on Fire](articles/tcl-esp32-en/index.md)
+explains why I wrote the interpreter and how a flip clock in Tcl compares with
+the same clock in C.
+
 [Get started with Tcl](dgx/tcl-start-en.md){ .md-button .md-button--primary }
 [How it was measured](dgx/benchmarks-en.md#tcl-beside-lua){ .md-button }
 
