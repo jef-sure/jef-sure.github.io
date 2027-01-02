@@ -333,6 +333,7 @@ nav:
       - articles/living-water-en/index.md
       - articles/soft-pen-en/index.md
       - articles/dgx-toolkit-en/index.md
+      - articles/tcl-esp32-en/index.md
       - dgx/dsi-display-en.md
       - По-русски:
           - articles/matrix-font-ru/index.md
@@ -341,6 +342,7 @@ nav:
           - articles/life-morphing-ru/index.md
           - articles/living-water-ru/index.md
           - articles/soft-pen-ru/index.md
+          - articles/tcl-esp32-ru/index.md
           - dgx/dsi-display-ru.md
   - Misc:
       - misc/index.md
