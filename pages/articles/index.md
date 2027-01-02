@@ -14,4 +14,5 @@ description: "Articles by Anton Petrusevich about graphics and gadgets on the ES
 | [Hard pen, soft pen](soft-pen-en/index.md) | [Перо и мягкое перо](soft-pen-ru/index.md) | [Habr](https://habr.com/ru/articles/1114730/), [Hackaday.io](https://hackaday.io/project/206968/log/253136-hard-pen-soft-pen) (seven logs) |
 | [DGX: an ESP32 graphics toolkit, I2C to MIPI-DSI](dgx-toolkit-en/index.md) | | [Hackaday.io](https://hackaday.io/project/207658-dgx-an-esp32-graphics-toolkit-i2c-to-mipi-dsi), nine logs so far |
 | | [Перекидные часы на ESP32](https://habr.com/ru/articles/1122220/) | [Habr](https://habr.com/ru/articles/1122220/) |
+| | [Я откопал его и теперь он зажигает: Tcl на ESP32](https://habr.com/ru/articles/1127616/) | [Habr](https://habr.com/ru/articles/1127616/) |
 | [A MIPI-DSI Display in DGX: Frame Buffer, Scan and Tearing](../dgx/dsi-display-en.md) | [Дисплей на MIPI-DSI в DGX: кадровый буфер, луч и разрывы](../dgx/dsi-display-ru.md) | the DGX documentation |
