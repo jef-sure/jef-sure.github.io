@@ -28,6 +28,8 @@ Another fair question: why put an interpreter inside a graphics library? It so h
 
 I wrote fourteen small benchmark programs in Tcl, Lua, and Python: sorting, a maze, parsing GPS sentences, plasma, and so on. On an ESP32, a Tcl program takes on average 64% of the time of the same program in Lua 5.5.1, while MicroPython 1.29.0 takes 4.3 times as long as Tcl. Tcl's lead is biggest where a single command computes a whole array of numbers: fire, plasma, the Game of Life, sound processing. Without those four programs the figure is 92%, so the two languages run nearly neck and neck. Heapsort, the maze, the queens, and the bouncing balls are faster in Lua. Lua takes up about half as much flash, but a Tcl program needs on average a third as much RAM, and on an ESP32, RAM is usually the first to run out. All the programs and numbers are [in the docs](../../dgx/benchmarks-en.md#tcl-beside-lua).
 
+My Tcl interpreter is open source and ready to use: the language is part of the [DGX](https://components.espressif.com/components/jef-sure/dgx) component, and [DGX Tcl Extra](https://components.espressif.com/components/jef-sure/dgx-tcl-extra) adds I2C, Wi-Fi, MQTT, and more. Both install from the Espressif component registry.
+
 ## What Tcl looks like
 
 If you've never seen Tcl, nearly all of its syntax fits into four lines:

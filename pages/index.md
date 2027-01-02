@@ -47,8 +47,8 @@ DGX includes an interpreter for a dialect of Tcl 8.6. Scripts are compiled to
 bytecode when the firmware is built, so a misspelled command stops the build,
 and the bytecode runs from flash.
 
-In a benchmark of fourteen small programs on an ESP32, Tcl takes 64% of the
-time of Lua 5.5.1 and 34% of its RAM. Lua uses less flash: 141 KB compared
+In a benchmark of fourteen small programs on an ESP32, Tcl is 1.6 times as fast
+as Lua 5.5.1 and uses about a third of the RAM. Lua uses less flash: 141 KB compared
 with about 300 KB. On a chip with 4 MB of flash and some 300 KB of free RAM, a
 kilobyte of flash usually matters less than a kilobyte of RAM.
 
