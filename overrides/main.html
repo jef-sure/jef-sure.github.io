@@ -1,5 +1,16 @@
 {% extends "base.html" %}
 
+{% block site_meta %}
+  {{ super() }}
+  {# 404.html is not a page and has no languages #}
+  {% for language, address in (languages | d({})).items() %}
+    <link rel="alternate" hreflang="{{ language }}" href="{{ address }}">
+  {% endfor %}
+  {% if languages %}
+    <link rel="alternate" hreflang="x-default" href="{{ languages.en }}">
+  {% endif %}
+{% endblock %}
+
 {% block htmltitle %}
   {% if head_title %}
     <title>{{ head_title | e }}</title>

@@ -36,6 +36,7 @@ hooks:
   - dates.py
   - titles.py
   - descriptions.py
+  - languages.py
 
 plugins:
   - search:

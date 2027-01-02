@@ -26,6 +26,8 @@ release. What lives here, in `pages/`, is the rest:
 - `descriptions.py`: the description of a page for search engines: its first
   paragraph, or a text written by hand in `projects.yml` or in the front
   matter of a page of `pages/`.
+- `languages.py`: marks the Russian pages as Russian and ties the two versions
+  of a page together with `hreflang` links.
 - `compare.py`: counts headings, list items, code, table cells and pictures
   of each page against the same file rendered as GitHub reads Markdown. A
   difference means the site shows the file otherwise than GitHub does.
